@@ -43,25 +43,25 @@ class FakeRng:
 class ProtocolHelperTests(unittest.TestCase):
     def test_normalize_proxy_url(self):
         self.assertEqual(
-            normalize_proxy_url("https://tg-ha-miniapp.a.2na.am/"), "https://tg-ha-miniapp.a.2na.am"
+            normalize_proxy_url("https://iot-proxy.a.2na.am/"), "https://iot-proxy.a.2na.am"
         )
         self.assertEqual(
-            normalize_proxy_url("  https://tg-ha-miniapp.a.2na.am///  "), "https://tg-ha-miniapp.a.2na.am"
+            normalize_proxy_url("  https://iot-proxy.a.2na.am///  "), "https://iot-proxy.a.2na.am"
         )
-        self.assertEqual(normalize_proxy_url("wss://tg-ha-miniapp.a.2na.am/"), "https://tg-ha-miniapp.a.2na.am")
+        self.assertEqual(normalize_proxy_url("wss://iot-proxy.a.2na.am/"), "https://iot-proxy.a.2na.am")
         self.assertEqual(normalize_proxy_url("ws://127.0.0.1:30005"), "http://127.0.0.1:30005")
         self.assertEqual(normalize_proxy_url("http://localhost:30005/"), "http://localhost:30005")
-        for bad in ("", "   ", "tg-ha-miniapp.a.2na.am", "ftp://example.com", "https://"):
+        for bad in ("", "   ", "iot-proxy.a.2na.am", "ftp://example.com", "https://"):
             with self.subTest(url=bad), self.assertRaises(ValueError):
                 normalize_proxy_url(bad)
 
     def test_build_ws_url(self):
         self.assertEqual(
-            build_ws_url("https://tg-ha-miniapp.a.2na.am/"),
-            "wss://tg-ha-miniapp.a.2na.am/ws/tunnel",
+            build_ws_url("https://iot-proxy.a.2na.am/"),
+            "wss://iot-proxy.a.2na.am/ws/tunnel",
         )
         self.assertEqual(build_ws_url("http://localhost:30005"), "ws://localhost:30005/ws/tunnel")
-        self.assertEqual(build_ws_url("wss://tg-ha-miniapp.a.2na.am"), "wss://tg-ha-miniapp.a.2na.am/ws/tunnel")
+        self.assertEqual(build_ws_url("wss://iot-proxy.a.2na.am"), "wss://iot-proxy.a.2na.am/ws/tunnel")
         with self.assertRaises(ValueError):
             build_ws_url("")
 

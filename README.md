@@ -26,7 +26,7 @@ Copy `custom_components/tg_ha_tunnel` into your Home Assistant `config/custom_co
 ## Configuration
 
 1. In the proxy web dashboard create a home and copy its **Tunnel Token** (`hat_...`) and proxy URL
-   (default `https://tg-ha-miniapp.a.2na.am`).
+   (default `https://iot-proxy.a.2na.am`).
 2. Add the integration and paste both values. The integration verifies the token online; `401` is shown as
    an authentication error, network failures as a connection error.
 3. On the second wizard step choose the **allowed entities** (`exposed_entities`) and, optionally, the

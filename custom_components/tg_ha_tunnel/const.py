@@ -5,7 +5,7 @@ from __future__ import annotations
 DOMAIN = "tg_ha_tunnel"
 NAME = "Telegram HA Tunnel"
 
-DEFAULT_PROXY_URL = "https://tg-ha-miniapp.a.2na.am"
+DEFAULT_PROXY_URL = "https://iot-proxy.a.2na.am"
 
 CONF_PROXY_URL = "proxy_url"
 CONF_TUNNEL_TOKEN = "tunnel_token"
