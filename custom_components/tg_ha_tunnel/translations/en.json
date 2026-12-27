@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Telegram HA Tunnel",
+        "description": "Enter the proxy URL and the Tunnel Token from the proxy web dashboard.",
+        "data": {
+          "proxy_url": "Proxy URL",
+          "tunnel_token": "Tunnel Token"
+        }
+      },
+      "entities": {
+        "title": "Device allowlist",
+        "description": "Choose entities that the Telegram Mini App may see for {home_name}. You can change this later via Configure.",
+        "data": {
+          "exposed_entities": "Allowed entities",
+          "read_only_entities": "Read-only entities"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update Tunnel Token",
+        "description": "The tunnel token for {proxy_url} was rotated or rejected. Check the proxy URL and paste the new Tunnel Token.",
+        "data": {
+          "proxy_url": "Proxy URL",
+          "tunnel_token": "New Tunnel Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid or revoked Tunnel Token",
+      "wrong_home": "This Tunnel Token belongs to another home",
+      "cannot_connect": "Cannot reach the proxy server",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This home is already configured",
+      "reauth_successful": "Tunnel Token updated",
+      "reauth_failed": "Reauthentication failed, please add the integration again"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Telegram devices",
+        "description": "Choose entities exposed to the Telegram Mini App and optionally mark entities that are read-only.",
+        "data": {
+          "exposed_entities": "Allowed entities",
+          "read_only_entities": "Read-only entities"
+        }
+      }
+    }
+  }
+}

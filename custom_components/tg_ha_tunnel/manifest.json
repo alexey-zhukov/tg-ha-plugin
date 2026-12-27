@@ -1,0 +1,12 @@
+{
+  "domain": "tg_ha_tunnel",
+  "name": "Telegram HA Tunnel",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/tg-ha/tg-ha-plugin",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/tg-ha/tg-ha-plugin/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

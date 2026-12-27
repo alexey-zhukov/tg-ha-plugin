@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Telegram HA Tunnel",
+        "description": "Введите адрес прокси и Tunnel Token из личного кабинета прокси.",
+        "data": {
+          "proxy_url": "Адрес прокси",
+          "tunnel_token": "Tunnel Token"
+        }
+      },
+      "entities": {
+        "title": "Белый список устройств",
+        "description": "Выберите устройства, которые Telegram Mini App сможет видеть для дома «{home_name}». Список можно изменить позже кнопкой «Настроить».",
+        "data": {
+          "exposed_entities": "Разрешённые сущности",
+          "read_only_entities": "Только для чтения"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Обновление Tunnel Token",
+        "description": "Tunnel Token для {proxy_url} был перевыпущен или отклонён. Проверьте адрес прокси и вставьте новый Tunnel Token.",
+        "data": {
+          "proxy_url": "Адрес прокси",
+          "tunnel_token": "Новый Tunnel Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Неверный или отозванный Tunnel Token",
+      "wrong_home": "Этот токен принадлежит другому дому",
+      "cannot_connect": "Не удалось подключиться к прокси-серверу",
+      "unknown": "Неожиданная ошибка"
+    },
+    "abort": {
+      "already_configured": "Этот дом уже подключён",
+      "reauth_successful": "Tunnel Token обновлён",
+      "reauth_failed": "Не удалось обновить доступ, добавьте интеграцию заново"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Устройства для Telegram",
+        "description": "Выберите сущности, доступные в Telegram Mini App, и при необходимости отметьте те, что доступны только для чтения.",
+        "data": {
+          "exposed_entities": "Разрешённые сущности",
+          "read_only_entities": "Только для чтения"
+        }
+      }
+    }
+  }
+}
